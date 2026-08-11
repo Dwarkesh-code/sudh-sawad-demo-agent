@@ -1,0 +1,11 @@
+.env
+shuddh_swad.db
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
